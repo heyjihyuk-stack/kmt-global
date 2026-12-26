@@ -759,6 +759,8 @@ html[lang="en"] .afact{grid-template-columns:104px minmax(0,1fr)}
 /* 2026-10-19 QA(JA): 제목·라벨은 구 단위 줄바꿈, 고정 폭 라벨 칸 확대, 도면 치수 글꼴 */
 html[lang="ja"] body :is(h1,h2,h3,summary,.label){word-break:auto-phrase!important}
 html[lang="ja"] body .part__h{word-break:keep-all!important}
+/* 2026-12-27: 강조 문장은 <wbr> 위치(문절)에서만 줄바꿈, 모든 브라우저 공통 */
+html[lang="ja"] body .redline__t{word-break:keep-all!important}
 html[lang="ja"] .passport > div{grid-template-columns:6.4em minmax(0,1fr)}
 html[lang="ja"] .sheetnav__name{max-width:none}
 html[lang="ja"] svg.fig .dim{font-family:"IBM Plex Mono","IBM Plex Sans JP",ui-monospace,monospace}
